@@ -1,0 +1,27 @@
+@import url('https://googleapis.com');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.menu .menu-item:hover{
+    color:#FFFFFF;
+}
+
+.hero{
+    background-image: url('Hero.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+.services-container{
+    background-image: url('servicesbg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.service .h1{
+    font-size: larger;
+    font-family: 'Abril Fatface', cursive;
+}
